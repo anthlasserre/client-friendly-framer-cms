@@ -47,11 +47,11 @@
     "vite": "^7.3.8"
   },
   "//overrides": {
-    "@tanstack/start-server-core": "GHSA-qx66-fv34-fjm8 (critical, XSS réfléchie non authentifiée dans les réponses server-function, <1.169.39). Épinglé sur la version exacte attendue par @tanstack/react-start 1.168.61 pour garder un seul router-core. À retirer lors du passage à vite 8 + @tanstack/react-start >=1.169.",
-    "seroval": "GHSA-p6vx-979v-rg4c (critical, fromJSON thenable, <1.6.2) et GHSA-7rv5-mrxv-xcr9 (high, <=1.6.7). Transitif via @tanstack/router-core. À retirer quand router-core impose seroval >=1.6.8."
+    "@tanstack/start-server-core": "GHSA-qx66-fv34-fjm8 (critical, XSS réfléchie non authentifiée dans les réponses server-function, <1.169.39). Épinglé sur la version exacte attendue par @tanstack/react-start 1.168.61 pour garder un seul router-core : à aligner dans le même commit que toute montée de @tanstack/react-start, et à retirer dès que sa plage garantit >=1.169.39.",
+    "seroval": "GHSA-p6vx-979v-rg4c (critical, fromJSON thenable, <1.6.2) et GHSA-7rv5-mrxv-xcr9 (high, <=1.6.7). Plancher à 1.8.0 pour respecter le peer de seroval-plugins. Transitif via @tanstack/router-core. À retirer quand router-core impose seroval >=1.8.0."
   },
   "overrides": {
     "@tanstack/start-server-core": "1.169.40",
-    "seroval": "^1.6.8"
+    "seroval": "^1.8.0"
   }
 }
