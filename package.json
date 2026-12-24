@@ -16,8 +16,8 @@
     "@radix-ui/react-popover": "^1.1.6",
     "@radix-ui/react-slot": "^1.1.2",
     "@tanstack/react-query": "^5.62.0",
-    "@tanstack/react-router": "^1.169.2",
-    "@tanstack/react-start": "^1.167.0",
+    "@tanstack/react-router": "1.170.42",
+    "@tanstack/react-start": "1.168.61",
     "@tiptap/extension-link": "^3.23.4",
     "@tiptap/pm": "^3.23.4",
     "@tiptap/react": "^3.23.4",
@@ -44,6 +44,14 @@
     "tailwindcss": "^4.0.0",
     "tsx": "^4.19.2",
     "typescript": "^5.6.3",
-    "vite": "^7.0.0"
+    "vite": "^7.3.8"
+  },
+  "//overrides": {
+    "@tanstack/start-server-core": "GHSA-qx66-fv34-fjm8 (critical, XSS réfléchie non authentifiée dans les réponses server-function, <1.169.39). Épinglé sur la version exacte attendue par @tanstack/react-start 1.168.61 pour garder un seul router-core. À retirer lors du passage à vite 8 + @tanstack/react-start >=1.169.",
+    "seroval": "GHSA-p6vx-979v-rg4c (critical, fromJSON thenable, <1.6.2) et GHSA-7rv5-mrxv-xcr9 (high, <=1.6.7). Transitif via @tanstack/router-core. À retirer quand router-core impose seroval >=1.6.8."
+  },
+  "overrides": {
+    "@tanstack/start-server-core": "1.169.40",
+    "seroval": "^1.6.8"
   }
 }
