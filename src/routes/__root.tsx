@@ -4,6 +4,7 @@ import {
   createRootRoute,
   HeadContent,
   Scripts,
+  type ErrorComponentProps,
 } from "@tanstack/react-router";
 import { Toaster } from "sonner";
 import globalsCss from "~/styles/globals.css?url";
@@ -47,7 +48,7 @@ function RootComponent() {
   );
 }
 
-function RootErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
+function RootErrorComponent({ error, reset }: ErrorComponentProps) {
   return (
     <RootDocument locale="en">
       <I18nProvider locale="en" appName="CMS" websiteUrl={null}>
